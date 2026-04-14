@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estacionamento - Versão 2</title>
+    <link rel="stylesheet" href="ATV 5 - Estacionamento do mal.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Calculador de tarifas malvado</h1>
+        <p class="subtitulo">Informe a data e hora de entrada e saída do veículo.</p>
+
+        <div class="formulario">
+            <label for="checkin">Data e hora de entrada:</label>
+            <input type="datetime-local" id="checkin">
+
+            <label for="checkout">Data e hora de saída:</label>
+            <input type="datetime-local" id="checkout">
+
+            <div class="opcoes">
+                <label class="checkbox-label">
+                    <input type="checkbox" id="comprimento">
+                    Carro grande
+                </label>
+
+                <label class="checkbox-label">
+                    <input type="checkbox" id="frequente">
+                    Cliente frequente
+                </label>
+            </div>
+
+            <button type="button" onclick="calcularTarifa()">Calcular tarifa</button>
+        </div>
+
+        <div id="container-aviso" class="aviso" hidden>
+            <p id="mensagem-aviso"></p>
+        </div>
+
+        <div class="resultado-box">
+            <p id="resultado">O valor total será exibido aqui.</p>
+        </div>
+    </main>
+
+    <script src="ATV 5 - Estacionamento do mal.js"></script>
+</body>
+</html>
