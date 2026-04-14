@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Placar Profissional</title>
+  <link rel="stylesheet" href="ATV3 - Esse maldoso placar é da Amanda.css">
+</head>
+
+<body>
+
+  <h1> Placar de Jogo</h1>
+
+  <div class="placar">
+
+    <div class="time">
+      <input id="nomeA" placeholder="Time A">
+      
+      <div class="sets">Sets: <span id="setsA">0</span></div>
+      <div id="pontosA" class="pontos">0</div>
+
+      <button class="add" onclick="adicionarPonto('A')">+ Ponto</button>
+      <button class="remove" onclick="removerPonto('A')">- Ponto</button>
+    </div>
+
+    <div class="time">
+      <input id="nomeB" placeholder="Time B">
+
+      <div class="sets">Sets: <span id="setsB">0</span></div>
+      <div id="pontosB" class="pontos">0</div>
+
+      <button class="add" onclick="adicionarPonto('B')">+ Ponto</button>
+      <button class="remove" onclick="removerPonto('B')">- Ponto</button>
+    </div>
+
+  </div>
+
+  <button class="reset" onclick="resetarTudo()">Resetar Tudo</button>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <br>
+  <footer id="CorFooter">
+   Controle de Placar  
+  </footer>
+
+  <script src="ATV3 - O maldoso placar.js"></script>
+</body>
+</html>

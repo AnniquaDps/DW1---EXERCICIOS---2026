@@ -1,0 +1,79 @@
+body {
+    background-color: #f5f7fa;
+    font-family: Arial, sans-serif;
+    color: #333;
+    text-align: center;
+}
+
+.container {
+    max-width: 450px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: #1e3a8a; /* azul forte */
+}
+
+h3 {
+    color: #2563eb; /* azul médio */
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #1e40af;
+}
+
+input {
+    width: 90%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+}
+
+input:focus {
+    border: 1px solid #2563eb;
+    box-shadow: 0 0 5px #93c5fd;
+}
+
+input[type="button"] {
+    margin-top: 20px;
+    background: #2563eb;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    border: none;
+}
+
+input[type="button"]:hover {
+    background: #1e40af;
+    transform: scale(1.05);
+}
+
+#resposta {
+    display: block;
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e0f2fe;
+    border: 1px solid #2563eb;
+    border-radius: 10px;
+    color: #1e3a8a;
+    font-weight: bold;
+}
+
+/* 🔴 FOOTER DE AVISO */
+footer {
+    margin-top: 30px;
+    padding: 10px;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+}
